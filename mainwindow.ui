@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>720</width><height>420</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>Trens</string>
+  </property>
+
+  <widget class="QWidget" name="centralwidget">
+   <!-- Sliders de velocidade -->
+   <widget class="QSlider" name="s1">
+    <property name="geometry"><rect><x>20</x><y>330</y><width>280</width><height>20</height></rect></property>
+    <property name="orientation"><enum>Qt::Horizontal</enum></property>
+   </widget>
+   <widget class="QSlider" name="s2">
+    <property name="geometry"><rect><x>20</x><y>355</y><width>280</width><height>20</height></rect></property>
+    <property name="orientation"><enum>Qt::Horizontal</enum></property>
+   </widget>
+   <widget class="QSlider" name="s3">
+    <property name="geometry"><rect><x>20</x><y>380</y><width>280</width><height>20</height></rect></property>
+    <property name="orientation"><enum>Qt::Horizontal</enum></property>
+   </widget>
+   <widget class="QSlider" name="s4">
+    <property name="geometry"><rect><x>360</x><y>330</y><width>280</width><height>20</height></rect></property>
+    <property name="orientation"><enum>Qt::Horizontal</enum></property>
+   </widget>
+   <widget class="QSlider" name="s5">
+    <property name="geometry"><rect><x>360</x><y>355</y><width>280</width><height>20</height></rect></property>
+    <property name="orientation"><enum>Qt::Horizontal</enum></property>
+   </widget>
+   <widget class="QSlider" name="s6">
+    <property name="geometry"><rect><x>360</x><y>380</y><width>280</width><height>20</height></rect></property>
+    <property name="orientation"><enum>Qt::Horizontal</enum></property>
+   </widget>
+
+   <!-- Sprites dos trens (labels quadradinhos coloridos) -->
+   <widget class="QLabel" name="train1">
+    <property name="geometry"><rect><x>120</x><y>60</y><width>10</width><height>10</height></rect></property>
+    <property name="styleSheet"><string notr="true">background:#2ecc71;</string></property>
+    <property name="text"><string/></property>
+   </widget>
+   <widget class="QLabel" name="train2">
+    <property name="geometry"><rect><x>220</x><y>60</y><width>10</width><height>10</height></rect></property>
+    <property name="styleSheet"><string notr="true">background:#e74c3c;</string></property>
+    <property name="text"><string/></property>
+   </widget>
+   <widget class="QLabel" name="train3">
+    <property name="geometry"><rect><x>320</x><y>60</y><width>10</width><height>10</height></rect></property>
+    <property name="styleSheet"><string notr="true">background:#3498db;</string></property>
+    <property name="text"><string/></property>
+   </widget>
+   <widget class="QLabel" name="train4">
+    <property name="geometry"><rect><x>120</x><y>160</y><width>10</width><height>10</height></rect></property>
+    <property name="styleSheet"><string notr="true">background:#f39c12;</string></property>
+    <property name="text"><string/></property>
+   </widget>
+   <widget class="QLabel" name="train5">
+    <property name="geometry"><rect><x>320</x><y>160</y><width>10</width><height>10</height></rect></property>
+    <property name="styleSheet"><string notr="true">background:#8e44ad;</string></property>
+    <property name="text"><string/></property>
+   </widget>
+   <widget class="QLabel" name="train6">
+    <property name="geometry"><rect><x>80</x><y>20</y><width>10</width><height>10</height></rect></property>
+    <property name="styleSheet"><string notr="true">background:#2c3e50;</string></property>
+    <property name="text"><string/></property>
+   </widget>
+  </widget>
+
+  <widget class="QMenuBar" name="menubar"/>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
